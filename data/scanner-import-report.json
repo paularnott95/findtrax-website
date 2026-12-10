@@ -1,14 +1,14 @@
 {
   "status": {
-    "lastScanAt": "2026-12-09T19:56:51.980Z",
+    "lastScanAt": "2026-12-10T12:58:12.680Z",
     "importedCount": 0,
-    "publishableCount": 1,
+    "publishableCount": 0,
     "reviewCount": 0,
-    "skippedCount": 8,
-    "duplicateCount": 1,
+    "skippedCount": 7,
+    "duplicateCount": 0,
     "errorCount": 0,
     "enabledSourceCount": 1,
-    "queueDepth": 1,
+    "queueDepth": 0,
     "concurrency": 3,
     "sourceCount": 8,
     "sourceRunCount": 1,
@@ -18,7 +18,7 @@
         "countryCode": "GB",
         "fetched": 0,
         "parsed": 0,
-        "skipped": 1,
+        "skipped": 0,
         "errors": 0
       },
       "Missing People|GB": {
@@ -81,7 +81,7 @@
         "sourceName": "Police Scotland Jan Hussain official appeal",
         "countryCode": "GB",
         "fetched": 1,
-        "parsed": 1,
+        "parsed": 0,
         "skipped": 0,
         "errors": 0
       },
@@ -142,14 +142,7 @@
         "errors": 0
       }
     },
-    "perCountry": {
-      "GB": {
-        "seen": 1,
-        "publishable": 1,
-        "review": 0,
-        "skipped": 0
-      }
-    },
+    "perCountry": {},
     "scale": {
       "concurrencyDefault": 3,
       "sourceIsolation": true,
@@ -171,62 +164,12 @@
     {
       "sourceName": "Police Scotland Jan Hussain official appeal",
       "countryCode": "GB",
-      "status": 200,
+      "status": 503,
       "url": "https://www.scotland.police.uk/what-s-happening/news/2026/april/appeal-to-help-trace-jan-hussain-believed-to-have-travelled-to-glasgow/",
-      "parsedCount": 1
+      "parsedCount": 0
     }
   ],
-  "publishable": [
-    {
-      "id": "police-scotland-jan-hussain-2026-03-30-2424",
-      "externalId": "police-scotland-jan-hussain-2026-03-30-2424",
-      "slug": "jan-hussain",
-      "name": "Jan Hussain",
-      "age": 30,
-      "countryCode": "GB",
-      "countryName": "United Kingdom",
-      "countrySlug": "united-kingdom",
-      "region": "Scotland",
-      "city": "Glasgow",
-      "locationSlug": "glasgow-scotland-gb",
-      "missingSince": "Wednesday, 25 March, 2026",
-      "lastSeenLocationPublic": "Croftfoot Road area, south-east Glasgow, Scotland, United Kingdom",
-      "publicLatitude": 55.816,
-      "publicLongitude": -4.229,
-      "locationConfidence": "public-location-text",
-      "sourceName": "Police Scotland",
-      "sourceUrl": "https://www.scotland.police.uk/what-s-happening/news/2026/april/appeal-to-help-trace-jan-hussain-believed-to-have-travelled-to-glasgow/",
-      "sourcePublishedAt": "",
-      "importedAt": "2026-12-09T19:56:51.978Z",
-      "lastCheckedAt": "2026-12-09T19:56:51.978Z",
-      "status": "active",
-      "isPublic": true,
-      "caseType": "missing-person",
-      "shortSummary": "Police Scotland are appealing for public help to trace Jan Hussain. He was reported missing from Birmingham and is believed to have travelled to south-east Glasgow on Wednesday, 25 March 2026. Public information places him around the Croftfoot Road area.",
-      "publicDescription": "Police Scotland are appealing for public help to trace Jan Hussain. He was reported missing from Birmingham and is believed to have travelled to south-east Glasgow on Wednesday, 25 March 2026. Public information places him around the Croftfoot Road area.",
-      "gender": "male",
-      "physicalDescription": "around 5ft 7in, with shoulder-length brown hair, and of medium build",
-      "clothing": "brown trousers and a grey t-shirt",
-      "travelContext": "Believed to have travelled from Birmingham to south-east Glasgow.",
-      "photoUrl": "https://www.scotland.police.uk/spa-media/w51lcjaw/jan-hussain.png?width=247&height=281&mode=max",
-      "photoExtractionMethod": "source-specific:police-scotland",
-      "photoVisibility": "public-active",
-      "tags": [
-        "scanner-imported",
-        "public-source",
-        "status:active",
-        "country:United Kingdom",
-        "country-code:GB",
-        "country-slug:united-kingdom",
-        "location:glasgow-scotland-gb",
-        "city:Glasgow",
-        "region:Scotland",
-        "active"
-      ],
-      "contactInstruction": "Contact Police Scotland on 101 quoting reference 2424 of 30 March, 2026.",
-      "duplicateKey": "jan hussain|gb|wednesday 25 march 2026"
-    }
-  ],
+  "publishable": [],
   "review": [],
   "skipped": [
     {
@@ -263,63 +206,6 @@
       "sourceName": "INTERPOL Yellow Notices",
       "countryCode": "GLOBAL",
       "reason": "source-disabled"
-    },
-    {
-      "id": "police-scotland-jan-hussain-2026-03-30-2424",
-      "externalId": "police-scotland-jan-hussain-2026-03-30-2424",
-      "slug": "jan-hussain",
-      "name": "Jan Hussain",
-      "age": 30,
-      "missingSince": "Wednesday, 25 March, 2026",
-      "status": "active",
-      "isPublic": true,
-      "caseType": "missing-person",
-      "sourceName": "Police Scotland",
-      "sourceUrl": "https://www.scotland.police.uk/what-s-happening/news/2026/april/appeal-to-help-trace-jan-hussain-believed-to-have-travelled-to-glasgow/",
-      "sourcePublishedAt": "",
-      "importedAt": "2026-12-09T19:56:51.978Z",
-      "lastCheckedAt": "2026-12-09T19:56:51.978Z",
-      "shortSummary": "Police Scotland are appealing for public help to trace Jan Hussain. He was reported missing from Birmingham and is believed to have travelled to south-east Glasgow on Wednesday, 25 March 2026. Public information places him around the Croftfoot Road area.",
-      "publicDescription": "Police Scotland are appealing for public help to trace Jan Hussain. He was reported missing from Birmingham and is believed to have travelled to south-east Glasgow on Wednesday, 25 March 2026. Public information places him around the Croftfoot Road area.",
-      "gender": "male",
-      "physicalDescription": "around 5ft 7in, with shoulder-length brown hair, and of medium build",
-      "clothing": "brown trousers and a grey t-shirt",
-      "travelContext": "Believed to have travelled from Birmingham to south-east Glasgow.",
-      "sourceTitle": "You’ve accepted all cookies",
-      "sourceImageUrl": "https://www.scotland.police.uk/spa-media/w51lcjaw/jan-hussain.png?width=247&height=281&mode=max",
-      "photoUrl": "https://www.scotland.police.uk/spa-media/w51lcjaw/jan-hussain.png?width=247&height=281&mode=max",
-      "photoExtractionMethod": "source-specific:police-scotland",
-      "photoVisibility": "public-active",
-      "canShowPhotoWhileActive": true,
-      "canShowPhotoAfterFound": false,
-      "consentToDisplayAfterResolved": false,
-      "isMinor": false,
-      "tags": [
-        "scanner-imported",
-        "public-source",
-        "status:active",
-        "country:United Kingdom",
-        "country-code:GB",
-        "country-slug:united-kingdom",
-        "location:glasgow-scotland-gb",
-        "city:Glasgow",
-        "region:Scotland",
-        "active"
-      ],
-      "contactInstruction": "Contact Police Scotland on 101 quoting reference 2424 of 30 March, 2026.",
-      "duplicateKey": "jan hussain|gb|wednesday 25 march 2026",
-      "countryCode": "GB",
-      "countryName": "United Kingdom",
-      "countrySlug": "united-kingdom",
-      "region": "Scotland",
-      "city": "Glasgow",
-      "lastSeenLocationPublic": "Croftfoot Road area, south-east Glasgow, Scotland, United Kingdom",
-      "locationSlug": "glasgow-scotland-gb",
-      "locationConfidence": "public-location-text",
-      "publicLatitude": 55.816,
-      "publicLongitude": -4.229,
-      "reason": "duplicate-source-url",
-      "duplicate": true
     }
   ],
   "errors": []

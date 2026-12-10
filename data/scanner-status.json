@@ -1,13 +1,13 @@
 {
-  "lastScanAt": "2026-12-09T19:56:51.980Z",
+  "lastScanAt": "2026-12-10T12:58:12.680Z",
   "importedCount": 0,
-  "publishableCount": 1,
+  "publishableCount": 0,
   "reviewCount": 0,
-  "skippedCount": 8,
-  "duplicateCount": 1,
+  "skippedCount": 7,
+  "duplicateCount": 0,
   "errorCount": 0,
   "enabledSourceCount": 1,
-  "queueDepth": 1,
+  "queueDepth": 0,
   "concurrency": 3,
   "sourceCount": 8,
   "sourceRunCount": 1,
@@ -17,7 +17,7 @@
       "countryCode": "GB",
       "fetched": 0,
       "parsed": 0,
-      "skipped": 1,
+      "skipped": 0,
       "errors": 0
     },
     "Missing People|GB": {
@@ -80,7 +80,7 @@
       "sourceName": "Police Scotland Jan Hussain official appeal",
       "countryCode": "GB",
       "fetched": 1,
-      "parsed": 1,
+      "parsed": 0,
       "skipped": 0,
       "errors": 0
     },
@@ -141,14 +141,7 @@
       "errors": 0
     }
   },
-  "perCountry": {
-    "GB": {
-      "seen": 1,
-      "publishable": 1,
-      "review": 0,
-      "skipped": 0
-    }
-  },
+  "perCountry": {},
   "scale": {
     "concurrencyDefault": 3,
     "sourceIsolation": true,
