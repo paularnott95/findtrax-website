@@ -1,13 +1,13 @@
 {
-  "lastScanAt": "2027-01-02T04:50:54.015Z",
+  "lastScanAt": "2027-01-02T12:59:49.638Z",
   "importedCount": 0,
-  "publishableCount": 0,
+  "publishableCount": 1,
   "reviewCount": 0,
-  "skippedCount": 7,
-  "duplicateCount": 0,
-  "errorCount": 1,
+  "skippedCount": 8,
+  "duplicateCount": 1,
+  "errorCount": 0,
   "enabledSourceCount": 1,
-  "queueDepth": 0,
+  "queueDepth": 1,
   "concurrency": 3,
   "sourceCount": 8,
   "sourceRunCount": 1,
@@ -17,7 +17,7 @@
       "countryCode": "GB",
       "fetched": 0,
       "parsed": 0,
-      "skipped": 0,
+      "skipped": 1,
       "errors": 0
     },
     "Missing People|GB": {
@@ -76,6 +76,14 @@
       "skipped": 0,
       "errors": 0
     },
+    "Police Scotland Jan Hussain official appeal|GB": {
+      "sourceName": "Police Scotland Jan Hussain official appeal",
+      "countryCode": "GB",
+      "fetched": 1,
+      "parsed": 1,
+      "skipped": 0,
+      "errors": 0
+    },
     "Missing People UK public appeals|GB": {
       "sourceName": "Missing People UK public appeals",
       "countryCode": "GB",
@@ -131,17 +139,16 @@
       "parsed": 0,
       "skipped": 1,
       "errors": 0
-    },
-    "Police Scotland Jan Hussain official appeal|GB": {
-      "sourceName": "Police Scotland Jan Hussain official appeal",
-      "countryCode": "GB",
-      "fetched": 0,
-      "parsed": 0,
-      "skipped": 0,
-      "errors": 1
     }
   },
-  "perCountry": {},
+  "perCountry": {
+    "GB": {
+      "seen": 1,
+      "publishable": 1,
+      "review": 0,
+      "skipped": 0
+    }
+  },
   "scale": {
     "concurrencyDefault": 3,
     "sourceIsolation": true,
